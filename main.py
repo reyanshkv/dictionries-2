@@ -1,30 +1,30 @@
-# empty dictionary
-my_dict = {}
 
-my_dict = {1: 'apple', 2: ball}
-
-my_dict = {name: 'john', 1:[2, 3, 4]}
-
-my_dict = {name: 'jack', age: 26}
+my_tuple = ()
+print(my_tuple)
 
 
-print(my_dict['name'])
-print(my_dict.get['age'])
-
-my_dict['age'] = 27
-print(my_dict)
+my_tuple = (1, 2, 3)
+print(my_tuple)
 
 
-my_dict['address'] = 'Downtown'
-print(my_dict)
+my_tuple = (1, "Hello", 3.4)
+print(my_tuple)
 
 
-my_dict.pop('age')
-print(my_dict)
+my_tuple = ("mouse", [8, 4, 6], (1, 2, 3))
+print(my_tuple)
+
+my_tuple = ('p', 'e', 'r', 'm', 'i', 't')
+print(my_tuple[0])
+print(my_tuple[5])
+
+n_tuple = ("mouse", [8, 4, 6], (1, 2, 3))
+
+print(n_tuple[0][3])
+print(n_tuple[1][1])
 
 
-print("Address :", my_dict.get('address'))
+print("Sliced :", my_tuple[1.4])
 
-
-my_dict.clear()
-print(my_dict)
+for letter in (my_tuple):
+    print("Hellow", letter)
